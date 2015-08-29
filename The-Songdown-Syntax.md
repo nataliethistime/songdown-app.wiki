@@ -8,24 +8,24 @@ This is a Verse Header:
 Here be musical things.
 
 ..and right below here is the end marker.
----
+~~~
 ```
 
-There are three types of verses that you can make. They're distinguished by the last character of the verse header. A `+` means a verse of just chords. A `-` means a verse of just lyrics. A `:` means a normal verse of chords and lyrics together; this is the most commonly used verse type.
+There are four types of verses that you can make. They're distinguished by the last character of the verse header. A `+` means a verse of just chords. A `-` means a verse of just lyrics. A '*' means a verse containing guitar tablature. A `:` means a normal verse of chords and lyrics together; this is the most commonly used verse type.
 
 ```
 This Verse is just for Chords+
 C Am Em G
----
+~~~
 
 This Verse is just for Lyrics-
 Somewhere deep inside, something's got a hold on you
----
+~~~
 
 This Verse is for Chords and Lyrics:
 C                Am                      Em           G
 Somewhere deep inside, something's got a hold on you
----
+~~~
 ```
 
 ## Goto's
@@ -38,11 +38,11 @@ If you have a song which looks like this:
 ```
 Verse 1:
 Play some stuff here.
----
+~~~
 
 Verse 2:
 Play some more stuff here.
----
+~~~
 ```
 
 Then you can go back to `Verse 1` like this:
@@ -60,7 +60,7 @@ You can play `Verse 2` twice like this:
 You can also add extra instructions, like this:
 
 ```
--> Verse 1 x2 (softly fist time, build second time)
+-> Verse 1 x2 (softly fist time, build the second time)
 ```
 
-In the last example, there are three parts: the name (`Verse 1`), the number of times to repeat (`x2`) and the extra instructions (`(softly fist time, build second time)`). These sections can be in any order, as long as the `x` is before the number (for repeats) and the extra instructions are in brackets.
+In the last example, there are three parts: the name (`Verse 1`), the number of times to repeat (`x2`) and the extra instructions (`(softly fist time, build the second time)`). These sections can be in any order, as long as the `x` is before the number (for repeats) and the extra instructions are in brackets.
